@@ -543,3 +543,8 @@ Made with ❤️ by **Team SpaceHack**
 
 
 
+
+
+## Increase Test Coverage
+
+Documentation reference and guidelines for #12.
